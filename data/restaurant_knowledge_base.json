@@ -1,0 +1,1145 @@
+{
+    "restaurant_info": {
+        "name": "Crispy Nation",
+        "description": "A digital-first dining experience serving classic comfort food with a modern twist.",
+        "tagline": "Where Crispy Meets Delicious",
+        "location": "123 Digital Ave, Tech District",
+        "city": "Karachi",
+        "country": "Pakistan",
+        "phone": "+92-300-1234567",
+        "email": "hello@crispynation.com",
+        "hours": {
+            "weekdays": "11:00 AM - 10:00 PM",
+            "weekends": "10:00 AM - 11:00 PM",
+            "special": "Open on all public holidays"
+        },
+        "delivery_radius": "5 km",
+        "average_delivery_time": "30-45 minutes",
+        "seating_capacity": 50,
+        "wifi_available": true,
+        "parking_available": true
+    },
+    "menu": [
+        {
+            "category": "Burgers",
+            "description": "Handcrafted burgers made with premium ingredients",
+            "items": [
+                {
+                    "id": "burger",
+                    "name": "Classic Burger",
+                    "price": 1000,
+                    "currency": "PKR",
+                    "description": "Juicy beef patty topped with fresh lettuce, ripe tomato, and our signature secret sauce on a toasted bun.",
+                    "calories": 650,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "12-15 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Beef Patty",
+                        "Bun",
+                        "Lettuce",
+                        "Secret Sauce",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "cheese_burger",
+                    "name": "Cheese Burger",
+                    "price": 1200,
+                    "currency": "PKR",
+                    "description": "Classic burger elevated with melted cheddar cheese, caramelized onions, and pickles.",
+                    "calories": 750,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "12-15 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Beef Patty",
+                        "Bun",
+                        "Cheddar Cheese",
+                        "Lettuce",
+                        "Mozzarella",
+                        "Secret Sauce",
+                        "Swiss Cheese",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "spicy_burger",
+                    "name": "Spicy Jalape\u00f1o Burger",
+                    "price": 1300,
+                    "currency": "PKR",
+                    "description": "For heat lovers! Beef patty with jalape\u00f1os, pepper jack cheese, and spicy chipotle mayo.",
+                    "calories": 800,
+                    "spicy_level": 3,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "12-15 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Beef Patty",
+                        "Bun",
+                        "Cheddar Cheese",
+                        "Lettuce",
+                        "Mozzarella",
+                        "Pepper",
+                        "Secret Sauce",
+                        "Swiss Cheese",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "veggie_burger",
+                    "name": "Garden Veggie Burger",
+                    "price": 900,
+                    "currency": "PKR",
+                    "description": "Plant-based patty with fresh vegetables, avocado, and herb aioli on a whole wheat bun.",
+                    "calories": 450,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "soy"
+                    ],
+                    "preparation_time": "10-12 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Beef Patty",
+                        "Bun",
+                        "Lettuce",
+                        "Secret Sauce",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "mushroom_swiss_burger",
+                    "name": "Mushroom Swiss Burger",
+                    "price": 1350,
+                    "currency": "PKR",
+                    "description": "Beef patty topped with saut\u00e9ed mushrooms, Swiss cheese, and truffle aioli.",
+                    "calories": 720,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "12-15 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Beef Patty",
+                        "Bun",
+                        "Cheddar Cheese",
+                        "Lettuce",
+                        "Mozzarella",
+                        "Secret Sauce",
+                        "Swiss Cheese",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "bbq_bacon_burger",
+                    "name": "BBQ Bacon Burger",
+                    "price": 1450,
+                    "currency": "PKR",
+                    "description": "Beef patty with crispy bacon, cheddar cheese, BBQ sauce, and fried onions.",
+                    "calories": 850,
+                    "spicy_level": 1,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Bacon",
+                        "Beef Patty",
+                        "Bun",
+                        "Cheddar Cheese",
+                        "Lettuce",
+                        "Mozzarella",
+                        "Secret Sauce",
+                        "Swiss Cheese",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "double_deluxe_burger",
+                    "name": "Double Deluxe Burger",
+                    "price": 1600,
+                    "currency": "PKR",
+                    "description": "Two beef patties, double cheese, lettuce, tomato, pickles, and special sauce.",
+                    "calories": 1100,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Beef Patty",
+                        "Bun",
+                        "Cheddar Cheese",
+                        "Lettuce",
+                        "Mozzarella",
+                        "Secret Sauce",
+                        "Swiss Cheese",
+                        "Tomato"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Pizzas",
+            "description": "Wood-fired pizzas with authentic Italian flavors",
+            "items": [
+                {
+                    "id": "pizza",
+                    "name": "Cheese Pizza",
+                    "price": 1200,
+                    "currency": "PKR",
+                    "description": "Traditional thin crust pizza topped with rich tomato sauce, fresh mozzarella cheese, and basil.",
+                    "calories": 900,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Mozzarella",
+                        "Mozzarella Cheese",
+                        "Oregano",
+                        "Pizza Dough",
+                        "Swiss Cheese",
+                        "Tomato",
+                        "Tomato Sauce"
+                    ]
+                },
+                {
+                    "id": "pepperoni_pizza",
+                    "name": "Pepperoni Pizza",
+                    "price": 1500,
+                    "currency": "PKR",
+                    "description": "Classic pizza loaded with premium pepperoni slices and extra mozzarella cheese.",
+                    "calories": 1100,
+                    "spicy_level": 1,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Mozzarella",
+                        "Mozzarella Cheese",
+                        "Oregano",
+                        "Pizza Dough",
+                        "Swiss Cheese",
+                        "Tomato Sauce"
+                    ]
+                },
+                {
+                    "id": "veggie_pizza",
+                    "name": "Veggie Supreme Pizza",
+                    "price": 1400,
+                    "currency": "PKR",
+                    "description": "Garden fresh vegetables including bell peppers, mushrooms, olives, onions, and tomatoes.",
+                    "calories": 850,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Mozzarella Cheese",
+                        "Oregano",
+                        "Pizza Dough",
+                        "Tomato Sauce"
+                    ]
+                },
+                {
+                    "id": "bbq_chicken_pizza",
+                    "name": "BBQ Chicken Pizza",
+                    "price": 1600,
+                    "currency": "PKR",
+                    "description": "Grilled chicken with tangy BBQ sauce, red onions, and cilantro on a crispy crust.",
+                    "calories": 1050,
+                    "spicy_level": 1,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Grilled Chicken Breast",
+                        "Mozzarella Cheese",
+                        "Oregano",
+                        "Pizza Dough",
+                        "Spices",
+                        "Tomato Sauce"
+                    ]
+                },
+                {
+                    "id": "margherita_pizza",
+                    "name": "Margherita Pizza",
+                    "price": 1300,
+                    "currency": "PKR",
+                    "description": "Classic Italian pizza with fresh mozzarella, tomatoes, basil, and olive oil.",
+                    "calories": 800,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Mozzarella Cheese",
+                        "Olive",
+                        "Oregano",
+                        "Pizza Dough",
+                        "Tomato Sauce"
+                    ]
+                },
+                {
+                    "id": "meat_lovers_pizza",
+                    "name": "Meat Lovers Pizza",
+                    "price": 1700,
+                    "currency": "PKR",
+                    "description": "Loaded with pepperoni, sausage, bacon, and ground beef.",
+                    "calories": 1250,
+                    "spicy_level": 1,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "18-20 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Bacon",
+                        "Mozzarella Cheese",
+                        "Oregano",
+                        "Pizza Dough",
+                        "Tomato Sauce"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Pasta",
+            "description": "Authentic Italian pasta dishes made fresh daily",
+            "items": [
+                {
+                    "id": "spaghetti_carbonara",
+                    "name": "Spaghetti Carbonara",
+                    "price": 950,
+                    "currency": "PKR",
+                    "description": "Classic Italian pasta with creamy egg sauce, bacon, and parmesan cheese.",
+                    "calories": 700,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "12-15 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Bacon",
+                        "Cheddar Cheese",
+                        "Egg",
+                        "Garlic",
+                        "Mozzarella",
+                        "Olive Oil",
+                        "Pasta",
+                        "Swiss Cheese"
+                    ]
+                },
+                {
+                    "id": "penne_arrabbiata",
+                    "name": "Penne Arrabbiata",
+                    "price": 850,
+                    "currency": "PKR",
+                    "description": "Penne pasta in spicy tomato sauce with garlic and red chili flakes.",
+                    "calories": 550,
+                    "spicy_level": 3,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten"
+                    ],
+                    "preparation_time": "10-12 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Garlic",
+                        "Olive Oil",
+                        "Pasta",
+                        "Tomato"
+                    ]
+                },
+                {
+                    "id": "fettuccine_alfredo",
+                    "name": "Fettuccine Alfredo",
+                    "price": 900,
+                    "currency": "PKR",
+                    "description": "Creamy fettuccine pasta with rich parmesan alfredo sauce.",
+                    "calories": 800,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "12-15 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Garlic",
+                        "Olive Oil",
+                        "Pasta"
+                    ]
+                },
+                {
+                    "id": "lasagna",
+                    "name": "Classic Lasagna",
+                    "price": 1100,
+                    "currency": "PKR",
+                    "description": "Layers of pasta, meat sauce, ricotta, and mozzarella cheese baked to perfection.",
+                    "calories": 950,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "20-25 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Garlic",
+                        "Mozzarella",
+                        "Olive Oil",
+                        "Pasta",
+                        "Swiss Cheese"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Salads",
+            "description": "Fresh, crisp salads made daily",
+            "items": [
+                {
+                    "id": "salad",
+                    "name": "Caesar Salad",
+                    "price": 200,
+                    "currency": "PKR",
+                    "description": "Crisp romaine lettuce tossed with crunchy croutons, shaved parmesan cheese, and creamy Caesar dressing.",
+                    "calories": 350,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "5-7 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Croutons",
+                        "Mozzarella",
+                        "Olive Oil",
+                        "Romaine Lettuce",
+                        "Swiss Cheese"
+                    ]
+                },
+                {
+                    "id": "greek_salad",
+                    "name": "Greek Salad",
+                    "price": 250,
+                    "currency": "PKR",
+                    "description": "Mediterranean delight with cucumbers, tomatoes, olives, feta cheese, and olive oil dressing.",
+                    "calories": 280,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": true,
+                    "allergens": [
+                        "dairy"
+                    ],
+                    "preparation_time": "5-7 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Croutons",
+                        "Mozzarella",
+                        "Olive",
+                        "Olive Oil",
+                        "Romaine Lettuce",
+                        "Swiss Cheese"
+                    ]
+                },
+                {
+                    "id": "garden_salad",
+                    "name": "Garden Fresh Salad",
+                    "price": 180,
+                    "currency": "PKR",
+                    "description": "Mixed greens, cherry tomatoes, carrots, and cucumbers with balsamic vinaigrette.",
+                    "calories": 150,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "5-7 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Croutons",
+                        "Olive Oil",
+                        "Romaine Lettuce"
+                    ]
+                },
+                {
+                    "id": "chicken_caesar_salad",
+                    "name": "Chicken Caesar Salad",
+                    "price": 450,
+                    "currency": "PKR",
+                    "description": "Classic Caesar salad topped with grilled chicken breast strips.",
+                    "calories": 520,
+                    "spicy_level": 0,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "8-10 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Croutons",
+                        "Grilled Chicken Breast",
+                        "Olive Oil",
+                        "Romaine Lettuce",
+                        "Spices"
+                    ]
+                },
+                {
+                    "id": "asian_fusion_salad",
+                    "name": "Asian Fusion Salad",
+                    "price": 400,
+                    "currency": "PKR",
+                    "description": "Mixed greens with mandarin oranges, crispy noodles, and sesame ginger dressing.",
+                    "calories": 320,
+                    "spicy_level": 1,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "soy"
+                    ],
+                    "preparation_time": "7-9 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Croutons",
+                        "Olive Oil",
+                        "Romaine Lettuce"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Drinks",
+            "description": "Refreshing beverages to complement your meal",
+            "items": [
+                {
+                    "id": "soda",
+                    "name": "Soda",
+                    "price": 250,
+                    "currency": "PKR",
+                    "description": "Chilled carbonated beverage. Choices include Coke, Pepsi, or Sprite.",
+                    "calories": 150,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "1 minute",
+                    "popular": true,
+                    "ingredients": [
+                        "Carbonated Water",
+                        "Flavoring",
+                        "High Fructose Corn Syrup"
+                    ]
+                },
+                {
+                    "id": "fresh_juice",
+                    "name": "Fresh Juice",
+                    "price": 350,
+                    "currency": "PKR",
+                    "description": "Freshly squeezed orange, apple, or mixed fruit juice.",
+                    "calories": 120,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "3-5 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Apple"
+                    ]
+                },
+                {
+                    "id": "iced_tea",
+                    "name": "Iced Tea",
+                    "price": 200,
+                    "currency": "PKR",
+                    "description": "Refreshing iced tea with lemon. Choose sweetened or unsweetened.",
+                    "calories": 80,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "2 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Secret Family Recipe Ingredients"
+                    ]
+                },
+                {
+                    "id": "milkshake",
+                    "name": "Milkshake",
+                    "price": 450,
+                    "currency": "PKR",
+                    "description": "Creamy milkshake in chocolate, vanilla, or strawberry flavor.",
+                    "calories": 500,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": true,
+                    "allergens": [
+                        "dairy"
+                    ],
+                    "preparation_time": "3-5 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Chocolate",
+                        "Strawberry",
+                        "Vanilla"
+                    ]
+                },
+                {
+                    "id": "lemonade",
+                    "name": "Fresh Lemonade",
+                    "price": 220,
+                    "currency": "PKR",
+                    "description": "Freshly squeezed lemonade with mint leaves.",
+                    "calories": 90,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "3 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Secret Family Recipe Ingredients"
+                    ]
+                },
+                {
+                    "id": "coffee",
+                    "name": "Premium Coffee",
+                    "price": 300,
+                    "currency": "PKR",
+                    "description": "Hot or iced coffee - espresso, cappuccino, or latte.",
+                    "calories": 150,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": true,
+                    "allergens": [
+                        "dairy"
+                    ],
+                    "preparation_time": "5 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Coffee Beans",
+                        "Milk (optional)",
+                        "Water"
+                    ]
+                },
+                {
+                    "id": "smoothie",
+                    "name": "Fruit Smoothie",
+                    "price": 400,
+                    "currency": "PKR",
+                    "description": "Blended fresh fruits with yogurt. Mango, strawberry, or mixed berry.",
+                    "calories": 280,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": true,
+                    "allergens": [
+                        "dairy"
+                    ],
+                    "preparation_time": "4-6 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Mango",
+                        "Strawberry"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Sides",
+            "description": "Perfect accompaniments to your main course",
+            "items": [
+                {
+                    "id": "fries",
+                    "name": "French Fries",
+                    "price": 300,
+                    "currency": "PKR",
+                    "description": "Golden crispy fries seasoned with sea salt.",
+                    "calories": 400,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": true,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "8-10 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Potatoes",
+                        "Salt",
+                        "Vegetable Oil"
+                    ]
+                },
+                {
+                    "id": "onion_rings",
+                    "name": "Onion Rings",
+                    "price": 350,
+                    "currency": "PKR",
+                    "description": "Crispy battered onion rings served with ranch dipping sauce.",
+                    "calories": 450,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "8-10 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Onion"
+                    ]
+                },
+                {
+                    "id": "garlic_bread",
+                    "name": "Garlic Bread",
+                    "price": 250,
+                    "currency": "PKR",
+                    "description": "Toasted bread with garlic butter and herbs.",
+                    "calories": 320,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy"
+                    ],
+                    "preparation_time": "5-7 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Secret Family Recipe Ingredients"
+                    ]
+                },
+                {
+                    "id": "mozzarella_sticks",
+                    "name": "Mozzarella Sticks",
+                    "price": 450,
+                    "currency": "PKR",
+                    "description": "Breaded mozzarella cheese sticks served with marinara sauce.",
+                    "calories": 550,
+                    "spicy_level": 0,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "8-10 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Mozzarella",
+                        "Swiss Cheese"
+                    ]
+                },
+                {
+                    "id": "chicken_wings",
+                    "name": "Chicken Wings",
+                    "price": 600,
+                    "currency": "PKR",
+                    "description": "Crispy chicken wings with choice of BBQ, buffalo, or honey mustard sauce.",
+                    "calories": 650,
+                    "spicy_level": 2,
+                    "vegetarian": false,
+                    "vegan": false,
+                    "gluten_free": true,
+                    "allergens": [],
+                    "preparation_time": "15-18 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Grilled Chicken Breast",
+                        "Spices"
+                    ]
+                }
+            ]
+        },
+        {
+            "category": "Desserts",
+            "description": "Sweet treats to end your meal perfectly",
+            "items": [
+                {
+                    "id": "brownie",
+                    "name": "Chocolate Brownie",
+                    "price": 400,
+                    "currency": "PKR",
+                    "description": "Warm, fudgy chocolate brownie served with vanilla ice cream.",
+                    "calories": 550,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "5 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Chocolate",
+                        "Cream",
+                        "Vanilla"
+                    ]
+                },
+                {
+                    "id": "cheesecake",
+                    "name": "New York Cheesecake",
+                    "price": 500,
+                    "currency": "PKR",
+                    "description": "Creamy cheesecake with graham cracker crust and berry compote.",
+                    "calories": 450,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "3 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Cheddar Cheese",
+                        "Mozzarella",
+                        "Swiss Cheese"
+                    ]
+                },
+                {
+                    "id": "ice_cream_sundae",
+                    "name": "Ice Cream Sundae",
+                    "price": 350,
+                    "currency": "PKR",
+                    "description": "Three scoops of ice cream with chocolate sauce, whipped cream, and cherry.",
+                    "calories": 480,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": true,
+                    "allergens": [
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "3 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Chocolate",
+                        "Cream"
+                    ]
+                },
+                {
+                    "id": "tiramisu",
+                    "name": "Tiramisu",
+                    "price": 550,
+                    "currency": "PKR",
+                    "description": "Classic Italian dessert with coffee-soaked ladyfingers and mascarpone cream.",
+                    "calories": 420,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "3 minutes",
+                    "popular": true,
+                    "ingredients": [
+                        "Coffee Beans",
+                        "Cream",
+                        "Milk (optional)",
+                        "Water"
+                    ]
+                },
+                {
+                    "id": "apple_pie",
+                    "name": "Apple Pie",
+                    "price": 380,
+                    "currency": "PKR",
+                    "description": "Warm apple pie with cinnamon, served with vanilla ice cream.",
+                    "calories": 520,
+                    "vegetarian": true,
+                    "vegan": false,
+                    "gluten_free": false,
+                    "allergens": [
+                        "gluten",
+                        "dairy",
+                        "eggs"
+                    ],
+                    "preparation_time": "5 minutes",
+                    "popular": false,
+                    "ingredients": [
+                        "Apple",
+                        "Cinnamon",
+                        "Cream",
+                        "Vanilla"
+                    ]
+                }
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "category": "Hours & Location",
+            "questions": [
+                {
+                    "question": "What are your operating hours?",
+                    "answer": "We're open 11:00 AM - 10:00 PM on weekdays and 10:00 AM - 11:00 PM on weekends. We're also open on all public holidays!"
+                },
+                {
+                    "question": "Where are you located?",
+                    "answer": "We're located at 123 Digital Ave, Tech District, Karachi, Pakistan. We have parking available for customers."
+                },
+                {
+                    "question": "Do you offer delivery?",
+                    "answer": "Yes! We deliver within a 5 km radius. Average delivery time is 30-45 minutes."
+                },
+                {
+                    "question": "Is WiFi available?",
+                    "answer": "Yes, we offer free WiFi to all our customers. Ask our staff for the password."
+                }
+            ]
+        },
+        {
+            "category": "Dietary & Allergens",
+            "questions": [
+                {
+                    "question": "Do you have vegetarian options?",
+                    "answer": "Yes! We have several vegetarian options including our Garden Veggie Burger, all our salads, Cheese Pizza, Veggie Supreme Pizza, and various sides."
+                },
+                {
+                    "question": "Do you have vegan options?",
+                    "answer": "Yes! Our Garden Veggie Burger, Garden Fresh Salad, French Fries, and several drinks are vegan-friendly."
+                },
+                {
+                    "question": "Do you have gluten-free options?",
+                    "answer": "We offer Greek Salad and Garden Fresh Salad as gluten-free options. Most of our drinks are also gluten-free."
+                },
+                {
+                    "question": "How do I know about allergens?",
+                    "answer": "All our menu items list common allergens including gluten, dairy, eggs, and soy. Please inform our staff of any allergies when ordering."
+                },
+                {
+                    "question": "Can I customize my order?",
+                    "answer": "Absolutely! We're happy to accommodate special requests. Just let us know your preferences when ordering."
+                }
+            ]
+        },
+        {
+            "category": "Payment & Pricing",
+            "questions": [
+                {
+                    "question": "What payment methods do you accept?",
+                    "answer": "We accept cash, all major credit/debit cards, and mobile payment apps including JazzCash and Easypaisa."
+                },
+                {
+                    "question": "Are prices inclusive of tax?",
+                    "answer": "Yes, all prices displayed include applicable taxes."
+                },
+                {
+                    "question": "Do you offer any discounts?",
+                    "answer": "Yes! Check our promotions section for current offers. We also have a loyalty program for regular customers."
+                },
+                {
+                    "question": "Is there a delivery fee?",
+                    "answer": "Delivery is free for orders above PKR 1500. For orders below that, a PKR 150 delivery fee applies."
+                }
+            ]
+        },
+        {
+            "category": "Orders & Delivery",
+            "questions": [
+                {
+                    "question": "How long does preparation take?",
+                    "answer": "Most items are ready in 10-20 minutes. Pizzas and burgers take 12-18 minutes. Salads and drinks are faster at 5-7 minutes."
+                },
+                {
+                    "question": "Can I track my order?",
+                    "answer": "Yes! You'll receive an order ID when you place your order. Use it to track your order status in real-time."
+                },
+                {
+                    "question": "Can I cancel my order?",
+                    "answer": "Orders can be cancelled within 5 minutes of placing them. After that, preparation begins and cancellation may not be possible."
+                },
+                {
+                    "question": "What if my order is wrong?",
+                    "answer": "We apologize for any errors! Please contact us immediately at +92-300-1234567 or speak to our staff, and we'll make it right."
+                }
+            ]
+        }
+    ],
+    "policies": {
+        "delivery": {
+            "minimum_order": 500,
+            "delivery_fee": 150,
+            "free_delivery_threshold": 1500,
+            "delivery_radius_km": 5,
+            "estimated_time": "30-45 minutes"
+        },
+        "refund": {
+            "policy": "Full refund available if order is cancelled within 5 minutes of placement. After preparation begins, refunds are at management discretion.",
+            "contact": "+92-300-1234567"
+        },
+        "hygiene": {
+            "certifications": [
+                "Food Safety Certified",
+                "Health Department Approved"
+            ],
+            "practices": "We follow strict hygiene protocols including regular sanitization, temperature checks, and contactless delivery options."
+        }
+    },
+    "promotions": [
+        {
+            "id": "combo1",
+            "name": "Burger Combo",
+            "description": "Any burger + Fries + Soda",
+            "price": 1400,
+            "currency": "PKR",
+            "savings": 150,
+            "valid_until": "2025-12-31"
+        },
+        {
+            "id": "combo2",
+            "name": "Pizza Party",
+            "description": "Any Large Pizza + 2 Sodas + Garlic Bread",
+            "price": 1800,
+            "currency": "PKR",
+            "savings": 200,
+            "valid_until": "2025-12-31"
+        },
+        {
+            "id": "weekday_special",
+            "name": "Weekday Lunch Special",
+            "description": "20% off on all orders between 12 PM - 3 PM, Monday to Friday",
+            "discount_percentage": 20,
+            "valid_days": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+            ],
+            "valid_hours": "12:00 PM - 3:00 PM"
+        }
+    ],
+    "contact": {
+        "phone": "+92-300-1234567",
+        "email": "hello@crispynation.com",
+        "social_media": {
+            "facebook": "facebook.com/crispynation",
+            "instagram": "@crispynation",
+            "twitter": "@crispynation"
+        },
+        "support_hours": "10:00 AM - 11:00 PM Daily"
+    }
+}

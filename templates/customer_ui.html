@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crispy Nation | Premium Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0f172a;
+            --glass-bg: rgba(30, 41, 59, 0.7);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --primary: #FF6B35;
+            --primary-glow: rgba(255, 107, 53, 0.5);
+            --accent: #FF8E53;
+            --accent-pink: #FF5E78;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-dark);
+            background-image:
+                radial-gradient(circle at 10% 20%, rgba(255, 107, 53, 0.3) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(255, 94, 120, 0.2) 0%, transparent 40%);
+            color: var(--text-main);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: var(--bg-dark);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: var(--primary);
+            border-radius: 4px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Header */
+        .glass-header {
+            background: var(--glass-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 24px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            position: sticky;
+            top: 20px;
+            z-index: 100;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #FF6B35 0%, #FF5E78 50%, #FFD93D 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 0 20px var(--primary-glow);
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 12px;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 6px;
+            border-radius: 16px;
+        }
+
+        .tab-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 10px 24px;
+            border-radius: 12px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .tab-btn.active {
+            background: var(--primary);
+            color: white;
+            box-shadow: 0 0 20px var(--primary-glow);
+        }
+
+        /* Layout */
+        .grid-layout {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 40px;
+        }
+
+        /* Menu Grid */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .menu-card {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 20px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .menu-card:hover {
+            transform: translateY(-8px) scale(1.02);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .img-wrapper {
+            height: 200px;
+            border-radius: 16px;
+            overflow: hidden;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .menu-card:hover .img-wrapper img {
+            transform: scale(1.1);
+        }
+
+        .item-info h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .item-info .desc {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 16px;
+            min-height: 40px;
+        }
+
+        .item-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .price {
+            font-size: 22px;
+            font-weight: 700;
+            background: linear-gradient(135deg, #FF6B35 0%, #FF5E78 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .add-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: white;
+            border: 1px solid var(--glass-border);
+            padding: 10px 20px;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: 600;
+        }
+
+        .add-btn:hover {
+            background: var(--primary);
+            border-color: var(--primary);
+            box-shadow: 0 0 15px var(--primary-glow);
+        }
+
+        /* Cart Sidebar */
+        .cart-panel {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            border-radius: 24px;
+            padding: 30px;
+            position: sticky;
+            top: 140px;
+            height: fit-content;
+            max-height: calc(100vh - 160px);
+            overflow-y: auto;
+            backdrop-filter: blur(12px);
+        }
+
+        .cart-item {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 16px;
+            border-radius: 16px;
+            margin-bottom: 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .remove-icon {
+            color: #ef4444;
+            cursor: pointer;
+            opacity: 0.7;
+            font-size: 20px;
+            transition: 0.2s;
+        }
+
+        .remove-icon:hover {
+            opacity: 1;
+            transform: scale(1.2);
+        }
+
+        .checkout-main-btn {
+            background: linear-gradient(135deg, #FF6B35 0%, #FF5E78 100%);
+            width: 100%;
+            border: none;
+            padding: 16px;
+            border-radius: 16px;
+            color: white;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 24px;
+            transition: 0.3s;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.3);
+        }
+
+        .checkout-main-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px var(--primary-glow);
+        }
+
+        .checkout-main-btn:disabled {
+            filter: grayscale(1);
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+
+        /* Modal */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-card {
+            background: #1e293b;
+            border: 1px solid var(--glass-border);
+            padding: 40px;
+            border-radius: 24px;
+            width: 90%;
+            max-width: 450px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .input-dark {
+            width: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--glass-border);
+            padding: 14px;
+            border-radius: 12px;
+            color: white;
+            margin-bottom: 20px;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        .input-dark:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 10px var(--primary-glow);
+        }
+
+        .tab-content {
+            display: none;
+            animation: fadeIn 0.4s ease;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 900px) {
+            .grid-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="glass-header">
+            <div class="logo">Crisp Nation</div>
+            <nav class="nav-tabs">
+                <button class="tab-btn active" onclick="switchTab('menu')">Menu</button>
+                <button class="tab-btn" onclick="switchTab('track')">Track</button>
+                <button class="tab-btn" onclick="switchTab('history')">History</button>
+            </nav>
+        </header>
+
+        <!-- Menu Tab -->
+        <div id="menuTab" class="tab-content active">
+            <div class="grid-layout">
+                <main>
+                    <h2 style="font-size: 32px; margin-bottom: 30px;">Premium Selection</h2>
+                    <div class="menu-grid" id="menuGrid">
+                        <!-- Items Injected Here -->
+                    </div>
+                </main>
+                <aside>
+                    <div class="cart-panel">
+                        <h2 style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+                            <span>🛍️</span> Your Order
+                        </h2>
+                        <div id="cartItems"></div>
+                        <div id="cartTotal"
+                            style="margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--glass-border); display: none;">
+                            <div
+                                style="display: flex; justify-content: space-between; font-size: 20px; font-weight: 700;">
+                                <span>Total</span>
+                                <span
+                                    style="background: linear-gradient(135deg, #FF6B35 0%, #FF5E78 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent;"
+                                    id="totalAmount">PKR 0</span>
+                            </div>
+                        </div>
+                        <button class="checkout-main-btn" id="checkoutBtn" onclick="checkout()" disabled>
+                            Proceed to Checkout
+                        </button>
+                    </div>
+                </aside>
+            </div>
+        </div>
+
+        <!-- Track Tab -->
+        <div id="trackTab" class="tab-content">
+            <div class="cart-panel" style="max-width: 600px; margin: 0 auto; position: static;">
+                <h2 style="margin-bottom: 30px; text-align: center;">Order Tracking</h2>
+                <input type="text" class="input-dark" id="trackOrderId" placeholder="Enter Order ID (e.g., #123)">
+                <button class="checkout-main-btn" onclick="trackOrder()">Track Status</button>
+                <div id="orderStatusResult" style="margin-top: 30px;"></div>
+            </div>
+        </div>
+
+        <!-- History Tab -->
+        <div id="historyTab" class="tab-content">
+            <div class="grid-layout" style="grid-template-columns: 1fr;">
+                <h2 style="font-size: 32px;">Order History</h2>
+                <div id="orderHistoryList"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-card">
+            <h2 style="margin-bottom: 10px;">Final Details</h2>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">Where should we send this deliciousness?</p>
+
+            <input type="text" class="input-dark" id="custName" placeholder="Full Name">
+            <input type="tel" class="input-dark" id="custPhone" placeholder="Phone Number">
+            <input type="text" class="input-dark" id="custTable" placeholder="Table No. or Address">
+
+            <div style="display: flex; gap: 15px;">
+                <button class="add-btn" style="flex:1; background: transparent;" onclick="closeModal()">Cancel</button>
+                <button class="checkout-main-btn" style="flex:1; margin:0;" onclick="submitOrder()">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Logic Preserved and Adapted
+        const userId = 'user_' + Math.random().toString(36).substr(2, 9);
+        let menu = {};
+        let cart = [];
+        const icons = { burger: '🍔', pizza: '🍕', salad: '🥗', soda: '🥤' };
+
+        function switchTab(tab) {
+            document.querySelectorAll('.tab-btn').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+
+            if (tab === 'menu') {
+                document.querySelector('.tab-btn:nth-child(1)').classList.add('active');
+                document.getElementById('menuTab').classList.add('active');
+            } else if (tab === 'track') {
+                document.querySelector('.tab-btn:nth-child(2)').classList.add('active');
+                document.getElementById('trackTab').classList.add('active');
+            } else if (tab === 'history') {
+                document.querySelector('.tab-btn:nth-child(3)').classList.add('active');
+                document.getElementById('historyTab').classList.add('active');
+                loadOrderHistory();
+            }
+        }
+
+        async function loadMenu() {
+            try {
+                const response = await fetch('/menu');
+                menu = await response.json();
+                renderMenu();
+            } catch (e) { console.error("Menu Err", e); }
+        }
+
+        function renderMenu() {
+            const grid = document.getElementById('menuGrid');
+            grid.innerHTML = '';
+            for (const [key, item] of Object.entries(menu)) {
+                const card = document.createElement('div');
+                card.className = 'menu-card';
+
+                // Create image element
+                const imgWrapper = document.createElement('div');
+                imgWrapper.className = 'img-wrapper';
+
+                const img = document.createElement('img');
+                img.src = `/static/images/${key}.png`;
+                img.alt = item.name;
+                img.style.width = '100%';
+                img.style.height = '100%';
+                img.style.objectFit = 'cover';
+
+                // Fallback if image fails
+                img.onerror = function () {
+                    this.style.display = 'none';
+                    const fallback = document.createElement('div');
+                    fallback.style.cssText = 'font-size:60px; text-align:center; padding-top:50px; height:100%;';
+                    fallback.textContent = icons[key] || '🍽️';
+                    imgWrapper.appendChild(fallback);
+                };
+
+                imgWrapper.appendChild(img);
+
+                const itemInfo = document.createElement('div');
+                itemInfo.className = 'item-info';
+                itemInfo.innerHTML = `
+                    <h3>${item.name}</h3>
+                    <div class="desc">${item.description}</div>
+                    <div class="item-footer">
+                        <div class="price">PKR ${item.price}</div>
+                        <button class="add-btn" onclick="addToCart('${key}')">Add +</button>
+                    </div>
+                `;
+
+                card.appendChild(imgWrapper);
+                card.appendChild(itemInfo);
+                grid.appendChild(card);
+            }
+        }
+
+        function addToCart(itemKey) {
+            const item = menu[itemKey];
+            cart.push({ ...item, key: itemKey });
+            renderCart();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            renderCart();
+        }
+
+        function renderCart() {
+            const cartDiv = document.getElementById('cartItems');
+            const totalDiv = document.getElementById('cartTotal');
+            const totalAmount = document.getElementById('totalAmount');
+            const checkoutBtn = document.getElementById('checkoutBtn');
+
+            if (cart.length === 0) {
+                cartDiv.innerHTML = '<div style="text-align:center; padding:40px; color:var(--text-muted);">Your cart is empty</div>';
+                totalDiv.style.display = 'none';
+                checkoutBtn.disabled = true;
+                checkoutBtn.textContent = 'Proceed to Checkout';
+            } else {
+                cartDiv.innerHTML = cart.map((item, index) => `
+                    <div class="cart-item">
+                        <div>
+                            <div style="font-weight: 600;">${item.name}</div>
+                            <div style="background: linear-gradient(135deg, #FF6B35 0%, #FF5E78 100%); background-clip: text; -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size:14px;">PKR ${item.price}</div>
+                        </div>
+                        <div class="remove-icon" onclick="removeFromCart(${index})">✕</div>
+                    </div>
+                `).join('');
+
+                const total = cart.reduce((sum, item) => sum + item.price, 0);
+                totalAmount.textContent = `PKR ${total}`;
+                totalDiv.style.display = 'block';
+                checkoutBtn.disabled = false;
+            }
+        }
+
+        function checkout() {
+            if (cart.length === 0) return;
+            document.getElementById('checkoutModal').style.display = 'flex';
+        }
+
+        function closeModal() {
+            document.getElementById('checkoutModal').style.display = 'none';
+        }
+
+        async function submitOrder() {
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const table = document.getElementById('custTable').value.trim();
+
+            if (!name || !phone) {
+                alert("Please enter Name and Phone Number.");
+                return;
+            }
+
+            const itemsMap = {};
+            cart.forEach(item => {
+                itemsMap[item.key] = (itemsMap[item.key] || 0) + 1;
+            });
+
+            const orderItems = Object.entries(itemsMap).map(([key, qty]) => ({
+                item_id: key,
+                qty: qty
+            }));
+
+            closeModal();
+            const checkoutBtn = document.getElementById('checkoutBtn');
+            checkoutBtn.disabled = true;
+            checkoutBtn.textContent = 'Processing...';
+
+            try {
+                const response = await fetch('/orders', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        items: orderItems,
+                        user_detail: userId,
+                        customer_name: name,
+                        customer_phone: phone,
+                        table_number: table
+                    })
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+                    alert(`✨ Order Confirmed! #${data.order_id}\nTotal: PKR ${data.total_amount}`);
+                    cart = [];
+                    renderCart();
+                } else {
+                    const error = await response.json();
+                    alert('Order failed: ' + (error.detail || 'Unknown error'));
+                }
+            } catch (e) {
+                alert('Network error. Please try again.');
+            } finally {
+                checkoutBtn.disabled = false;
+                checkoutBtn.textContent = 'Proceed to Checkout';
+            }
+        }
+
+        // Track & History logic 
+        async function trackOrder() {
+            const orderId = document.getElementById('trackOrderId').value;
+            const resultDiv = document.getElementById('orderStatusResult');
+            if (!orderId) { alert('Please enter an Order ID'); return; }
+
+            try {
+                const cleanId = orderId.replace('#', '');
+                const response = await fetch(`/orders/${cleanId}`);
+                if (response.ok) {
+                    const data = await response.json();
+                    resultDiv.innerHTML = `
+                        <div class="menu-card" style="text-align:center;">
+                            <h3 style="color:var(--primary);">Order #${data.order_id}</h3>
+                            <div style="font-size:24px; font-weight:700; margin:10px 0;">${data.status}</div>
+                            <div style="color:var(--text-muted);">${data.items.map(i => i.name || i.item_id).join(', ')}</div>
+                        </div>
+                    `;
+                } else {
+                    resultDiv.innerHTML = `<div style="text-align:center; color:#ef4444;">Order not found.</div>`;
+                }
+            } catch (e) {
+                resultDiv.innerHTML = `<div style="text-align:center; color:#ef4444;">Error tracking order.</div>`;
+            }
+        }
+
+        async function loadOrderHistory() {
+            const response = await fetch('/orders');
+            const orders = await response.json();
+            const div = document.getElementById('orderHistoryList');
+            if (orders.length === 0) {
+                div.innerHTML = '<div style="text-align:center; padding:40px; color:var(--text-muted);">No orders yet</div>';
+            } else {
+                div.innerHTML = orders.slice(-5).reverse().map(order => `
+                    <div class="menu-card" style="margin-bottom:20px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <div>
+                                <h3 style="color:var(--primary);">Order #${order.order_id}</h3>
+                                <div style="color:var(--text-muted); font-size:14px;">Total: PKR ${order.total_amount} &bull; ${order.status}</div>
+                            </div>
+                            <!-- <button class="add-btn">Reorder</button> -->
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        loadMenu();
+        renderCart();
+    </script>
+</body>
+
+</html>
